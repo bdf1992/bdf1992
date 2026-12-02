@@ -12,7 +12,7 @@ I build AI-first every day. Agentic coding tools are how I work, and I hold thei
 
 #### Start here
 
-- **[software-factory](https://github.com/bdf1992/software-factory)**: moves a legacy C++ estimating kernel to C# / ASP.NET Core without changing a price. One acceptance procedure (IL audit, characterization tests, parity over 20,000 jobs at both the CLI and the HTTP API) rejects 12 of 12 seeded porting mistakes, and model-proposed ports run only in a sandbox with no secrets or network. Hardened by an adversarial review, written up as a case study.
+- **[software-factory](https://github.com/bdf1992/software-factory)**: moves a legacy C++ estimating kernel to C# / ASP.NET Core without changing a price. One acceptance procedure (IL audit, characterization tests, parity over 20,000 jobs at both the CLI and the HTTP API) rejects 12 of 12 seeded porting mistakes, and model-proposed ports run only in an isolated sandbox with no network or environment access. Hardened by an adversarial review, written up as a case study.
 - **[bounded-agents](https://github.com/bdf1992/bounded-agents)**: a governed support agent you can run in one command. State-machine workflow, least-privilege MCP server, PII and card redaction, traces with cost budgets, and an eval suite that gates CI.
 - **[portfolio](https://github.com/bdf1992/portfolio)**: browser demos of a bounded support agent, an authoring agent that builds and monitors its own workflow, and one permission policy enforced across editor, HTTP and MCP.
 
