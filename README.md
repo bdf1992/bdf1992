@@ -25,6 +25,6 @@ I build AI-first every day. Agentic coding tools are how I work, and I hold thei
 - **[HowDo](https://github.com/bdf1992/HowDo)**: understanding-before-acting discipline for agents (map, path, check, do, look, update), packaged as an installable plugin with a verify step.
 - **[nostalgia](https://github.com/bdf1992/nostalgia)**: equips agents to study existing games through shared CLI and MCP operations, then rebuild what a player asks for.
 
-**Stack:** Python · JavaScript/TypeScript · C# (Unity) · MCP · AWS · Claude Code
+**Skills:** Python · TypeScript/JavaScript · MCP servers and tool design · agent orchestration and state machines · RAG and search · evals and CI quality gates · tracing and cost budgets · context files and agent skills · PII redaction and least-privilege access · AWS · Claude Code
 
 [bdf1992.fb@gmail.com](mailto:bdf1992.fb@gmail.com)
